@@ -1,4 +1,4 @@
-The DwpReader is the library that the Magic Lantern Studio uses to read a Digital Workprint. This page describes what it is for, and the Digital Workprint Viewer, a standalone tool that is built on it.
+The DwpReader is the library that the Magic Lantern Studio uses to read a Digital Workprint and exposes the items to Java applications and tools. This page describes what it is for, and the Digital Workprint Viewer, a standalone tool that is built on it.
 
 # Overview
 
