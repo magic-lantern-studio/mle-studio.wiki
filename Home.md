@@ -11,3 +11,18 @@ Additional Magic Lantern Studio Organization documentation can be found on the [
 Legacy documentation can still be found on the SourceForge wiki at:
 
 [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
+
+
+# Build Status
+
+Here is the continuous integration status for the Magic Lantern Studio components.
+
+CI for Ubuntu 24.04 LTS 64-bit: 
+<a href="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/continuous-integration-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Build (Ubuntu 24.04)">
+</a>
+
+CI for Windows (Visual Studio 2022): 
+<a href="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/continuous-integration-windows-msvc17.yml"><img src="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Build (Windows, Visual Studio 2022)">
+</a>
+
+See [Continuous Integration](Continuous-Integration) for what the workflows build.
