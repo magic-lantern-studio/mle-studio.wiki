@@ -6,6 +6,13 @@ This wiki provides user and developer documentation for the Magic Lantern Studio
 
 Additional Magic Lantern Studio Organization documentation can be found on the [web site](https://magic-lantern-studio.github.io).
 
+Component documentation for this repository:
+
+* [DwpReader](DwpReader): the library that reads a Digital Workprint, and the Digital Workprint Viewer tool.
+* [CMake Build Instructions for Linux](CMake-Build-Instructions-for-Linux)
+* [Continuous Integration](Continuous-Integration)
+* [Unit Tests](Unit-Tests)
+
 ## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
