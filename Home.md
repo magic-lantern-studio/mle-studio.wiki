@@ -1,5 +1,7 @@
 Welcome to the mle-studio wiki!
 
+This project provides the Magic Lantern Studio tool components used to create Magic Lantern titles.
+
 # Documentation
 
 This wiki provides user and developer documentation for the Magic Lantern Studio libraries and tools. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
