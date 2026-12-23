@@ -13,7 +13,7 @@ Component documentation for this repository:
 * [DwpReader](DwpReader): the library that reads a Digital Workprint, and the Digital Workprint Viewer tool.
 * [CMake Build Instructions for Linux](CMake-Build-Instructions-for-Linux)
 * [Continuous Integration](Continuous-Integration)
-* [Unit Tests](Unit-Tests)
+* [Linux Unit Tests](Linux-Unit-Tests)
 
 ## Legacy Documentation [Deprecated]
 
@@ -45,4 +45,4 @@ Unit Tests for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/unit-tests-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-studio/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests (Ubuntu 24.04)">
 </a>
 
-See [Unit Tests](Unit-Tests) for what the tests cover.
+See [Linux Unit Tests](Linux-Unit-Tests) for what the tests cover.
